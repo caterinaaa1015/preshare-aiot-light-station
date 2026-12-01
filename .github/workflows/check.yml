@@ -1,0 +1,17 @@
+name: Source and Part1 data checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Recalculate historical report metrics
+        run: python3 analysis/reproduce_part1_metrics.py
+      - name: Validate source syntax and public contents
+        run: python3 tools/check_source.py
+      - name: Run data consistency tests
+        run: python3 -m unittest discover -s tests -v
