@@ -3,7 +3,7 @@
 建議儲存庫名稱：`preshare-aiot-light-station`，公開。此資料夾就是儲存庫根目錄，不要把整個SSAT_plus或私有交接ZIP上傳。
 
 已確認建立的公開儲存庫：https://github.com/caterinaaa1015/preshare-aiot-light-station
-確認時仍為空白；檔案尚未上傳。
+2026-12-01已完成首次上傳，包含66份程式與文件。未包含權重、私人設定或個人照片。
 
 ## 使用已登入的Chrome上傳
 
@@ -31,4 +31,4 @@ git push -u origin main
 
 ZIP只供交接，解壓後再上傳內部檔案；直接把ZIP放上GitHub不會變成可瀏覽的程式樹。大型權重與人臉照片不在本次公開範圍。
 
-遠端已建立；本檔更新時尚未推送檔案，不代表上傳已完成。
+遠端已建立並完成首次推送；日後修改仍需提交與推送，Actions以對應提交的實際執行結果為準。

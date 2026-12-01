@@ -10,6 +10,7 @@
 - `python -m unittest discover -s tests -v`：3項測試通過，包含原始報告三個差值、重複配對及無效數值拒絕。
 - `python analysis/reproduce_part1_metrics.py`：重算-0.02784、-0.03821、+0.00531，與報告一致。
 - `python ai_snapshot/check_assets.py --protect --swap --verify-hashes`：預期列出6項MISSING並以1結束。此公開版本刻意不包含權重；沒有把它寫成模型已準備好的成功測試。
+- 2026-12-01首次推送66份程式與文件至公開儲存庫`caterinaaa1015/preshare-aiot-light-station`的main分支；遠端Actions已觸發，結果以對應提交的執行頁面為準。
 
 ## 沒有執行
 

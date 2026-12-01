@@ -7,7 +7,8 @@
 - [x] 提供報告數值重算及資料檢查工具。
 - [x] 整理BOM、預計接線與未執行測試模板。
 - [x] 建立公開GitHub儲存庫caterinaaa1015/preshare-aiot-light-station。
-- [ ] 上傳專案並確認遠端檔案與Actions檢查結果。
+- [x] 上傳專案並確認遠端main分支已建立。
+- [ ] 確認對應提交的GitHub Actions檢查結果（以Actions頁面為準）。
 
 ## Part 2：硬體實作
 
